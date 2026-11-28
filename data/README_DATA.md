@@ -6,3 +6,6 @@
 
 Nguon: CME Group Volume & OI (product 437), CFTC COT. F = chot, P = so bo.
 Raw URL: https://raw.githubusercontent.com/mrtruong1319-ctrl/gold-oi-data/main/data/latest.json
+
+Tu phien 24/11/2026 (ngay roll), gc_close theo thang 2/2027 (thang chinh);
+gc_dec26 la gia thang 12 de tham chieu.
