@@ -1,18 +1,18 @@
 {
- "updated_vn": "2026-12-04 13:38",
- "last_session": "2026-12-03",
- "report": "P",
+ "updated_vn": "2026-12-04 23:13",
+ "last_session": "2026-12-02",
+ "report": "F",
  "oi_total": 346727,
- "oi_change": -3290,
- "gc_close": 3770.9,
- "price_change": 91.4,
+ "oi_change": -3006,
+ "gc_close": 3679.5,
+ "price_change": 51.8,
  "oi_dec26": 517,
- "chg_dec26": 0,
+ "chg_dec26": -482,
  "oi_feb27": 258226,
- "chg_feb27": -3181,
- "roll_net": -3181,
+ "chg_feb27": -2364,
+ "roll_net": -2846,
  "reading": "Gia tang, OI giam: dong Short",
  "gvz": 34.8,
  "sigma_usd": 77,
- "gc_dec26": 3743.8
+ "gc_dec26": 3651.9
 }
