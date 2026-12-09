@@ -19,6 +19,7 @@ date,gc_close,gc_dec26,price_change,oi_total,oi_change,volume,oi_dec26,chg_dec26
 2026-12-03,3770.9,3743.8,91.4,350356,3629,238310,432,-85,260738,2512,2427,1202,"Gia tang, OI tang: Long moi",F
 2026-12-04,3783.3,3756.4,12.4,350440,84,212598,356,-76,260978,240,164,-80,"Gia tang, OI tang: Long moi",F
 2026-12-07,3784.8,3758.4,1.5,350737,297,144250,510,154,260728,-250,-96,393,"Gia tang, OI tang: Long moi",F
+2026-12-08,3797.1,3771.1,12.3,352630,1893,113094,1116,606,260061,-667,-61,1954,"Gia tang, OI tang: Long moi",P
 
 "# Nguon: CME Group Volume & OI, GC (product 437). F=final, P=preliminary. 20/11 la ban so bo; ban final chua ra luc 2026-11-23 19:59 VN."
 "# Phien 23/11: ban so bo ~13:00-13:30 VN 24/11, ban final ~23:00 VN 24/11 (uoc tinh theo gio cap nhat cac ngay truoc)."
